@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Air Quality Prediction Dashboard</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f4f7fb;
+}
+
+/* NAV */
+nav{
+    background:#3b8ada;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+/* BOX */
+.container{
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.card{
+    width:95%;
+    max-width:900px;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.1);
+}
+
+/* INPUT */
+input{
+    padding:10px;
+    width:70%;
+}
+
+button{
+    padding:10px 20px;
+    background:#2ecc71;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+/* ALERT */
+#alert{
+    margin-top:10px;
+}
+
+/* GAUGE */
+.speedometer-container{
+    margin-top:30px;
+    text-align:center;
+}
+
+.gauge{
+    width:260px;
+    height:130px;
+    margin:auto;
+    position:relative;
+    border-top-left-radius:260px;
+    border-top-right-radius:260px;
+    overflow:hidden;
+}
+
+.gauge-bg{
+    width:100%;
+    height:100%;
+    background:conic-gradient(
+        #2ecc71 0deg 60deg,
+        #f1c40f 60deg 120deg,
+        #f39c12 120deg 180deg,
+        #e74c3c 180deg 240deg,
+        #8e44ad 240deg 300deg,
+        #2ecc71 300deg 360deg
+    );
+}
+
+.needle{
+    width:3px;
+    height:110px;
+    background:black;
+    position:absolute;
+    bottom:0;
+    left:50%;
+    transform-origin:bottom;
+    transform:rotate(-90deg);
+    transition:0.8s ease;
+}
+
+.center-point{
+    width:15px;
+    height:15px;
+    background:black;
+    border-radius:50%;
+    position:absolute;
+    bottom:-7px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+/* CHART */
+canvas{
+    margin-top:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<h2>🌍 Air Quality Prediction System</h2>
+ <ul>
+    <a href="index.html">Home</a>
+    <a href="awareness.html">Awareness</a>
+    <a href="healthtips.html">Health Tips</a>
+    <a href="videos.html">Videos</a>
+    <a href="future.html">Future</a>
+    </ul>
+</nav>
+
+<div class="container">
+
+<div class="card">
+
+<h1>📊 Prediction Dashboard</h1>
+<h3>🌍 Live AQI Monitoring</h3>
+
+<input id="location" placeholder="Enter City">
+<button onclick="predictAir()">Search</button>
+
+<hr>
+
+<p>📍 City: <span id="city">--</span></p>
+<p>🌡 Temp: <span id="temp">--</span></p>
+<p>💧 Humidity: <span id="humidity">--</span></p>
+<p>⏱ Time: <span id="time">--</span></p>
+
+<h2>AQI: <span id="aqi">--</span></h2>
+<p id="category"></p>
+
+<div id="alert"></div>
+
+<h3>🧠 Health Advice</h3>
+<p id="health"></p>
+
+<!-- GAUGE -->
+<div class="speedometer-container">
+
+<div class="gauge">
+<div class="gauge-bg"></div>
+<div id="needle" class="needle"></div>
+<div class="center-point"></div>
+</div>
+
+<h3 id="gaugeText">AQI Level</h3>
+
+</div>
+
+<!-- CHART -->
+<canvas id="chart"></canvas>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

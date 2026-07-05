@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Air Quality Awareness</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+    <h2>Air Quality</h2>
+    <ul>
+    <a href="index.html">Home</a>
+    <a href="prediction.html">Prediction</a>
+    <a href="healthtips.html">Health Tips</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="videos.html">Videos</a>
+    <a href="future.html">Future</a>
+    </ul>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<section class="py-4 text-center bg-light">
+    <div class="container">
+        <h1 class="fw-bold">Air Pollution Awareness</h1>
+        <p class="text-muted">Understand causes, effects, and prevention of air pollution</p>
+    </div>
+</section>
+
+<!-- ================= WHAT IS AIR POLLUTION ================= -->
+<section class="py-5">
+    <div class="container">
+        <h2>What is Air Pollution?</h2>
+        <p>
+            Air pollution is the presence of harmful substances like gases, dust, and smoke in the atmosphere
+            that affect human health, animals, and the environment.
+        </p>
+    </div>
+</section>
+
+<!-- ================= CAUSES ================= -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2>Causes of Air Pollution</h2>
+
+        <ul class="list-group mt-3">
+            <li class="list-group-item">Vehicle emissions</li>
+            <li class="list-group-item">Industrial smoke</li>
+            <li class="list-group-item">Burning fossil fuels</li>
+            <li class="list-group-item">Construction dust</li>
+            <li class="list-group-item">Deforestation</li>
+        </ul>
+    </div>
+</section>
+
+<!-- ================= EFFECTS ================= -->
+<section class="py-5">
+    <div class="container">
+        <h2>Effects of Air Pollution</h2>
+
+        <div class="row mt-3">
+            <div class="col-md-4">
+                <div class="card p-3 shadow">
+                    <h5>Health Issues</h5>
+                    <p>Respiratory diseases, asthma, and heart problems.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3 shadow">
+                    <h5>Environment Damage</h5>
+                    <p>Global warming and climate change.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3 shadow">
+                    <h5>Wildlife Impact</h5>
+                    <p>Affects animals and biodiversity.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= SOURCES ================= -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2>Sources of Pollution</h2>
+
+        <div class="row text-center mt-3">
+            <div class="col-md-3"><div class="card p-3">Factories</div></div>
+            <div class="col-md-3"><div class="card p-3">Vehicles</div></div>
+            <div class="col-md-3"><div class="card p-3">Power Plants</div></div>
+            <div class="col-md-3"><div class="card p-3">Waste Burning</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PREVENTION ================= -->
+<section class="py-5">
+    <div class="container">
+        <h2>Prevention Methods</h2>
+
+        <ul class="list-group mt-3">
+            <li class="list-group-item">Use public transport</li>
+            <li class="list-group-item">Plant more trees</li>
+            <li class="list-group-item">Reduce plastic burning</li>
+            <li class="list-group-item">Use clean energy (solar, wind)</li>
+            <li class="list-group-item">Follow emission rules</li>
+        </ul>
+    </div>
+</section>
+
+<!-- ================= GOVERNMENT INITIATIVES ================= -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2>Government Initiatives</h2>
+
+        <p>
+            Governments are taking steps such as emission control laws, air quality monitoring systems,
+            promoting electric vehicles, and implementing clean energy policies to reduce pollution.
+        </p>
+    </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="py-5">
+    <div class="container">
+        <h2>FAQ</h2>
+
+        <div class="accordion mt-3" id="faq">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">
+                        What is AQI?
+                    </button>
+                </h2>
+                <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+                    <div class="accordion-body">
+                        AQI is Air Quality Index used to measure air pollution levels.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">
+                        Why is air pollution dangerous?
+                    </button>
+                </h2>
+                <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                    <div class="accordion-body">
+                        It causes serious health problems like asthma and lung diseases.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q3">
+                        How can we reduce pollution?
+                    </button>
+                </h2>
+                <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                    <div class="accordion-body">
+                        By using public transport, planting trees, and reducing emissions.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-white text-center p-3">
+    <p class="mb-0">© 2026 Air Quality Awareness System</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
